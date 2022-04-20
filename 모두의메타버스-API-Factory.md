@@ -9,12 +9,14 @@
 
 ## 02. 게더타운 API 설명
 
-#### https://api.gather.town/getMap?apiKey={apiKey}&spaceId={spaceId}&mapId={mapId}
+### getMap API
+
+**API 요청 예시** : https://api.gather.town/getMap?apiKey={apiKey}&spaceId={spaceId}&mapId={mapId}
 
 getMap API는 apiKey 를 통해 Owner 권한이 있는 맵 인지를 판단하여 맵의 컨텐츠(오브젝트, 배경이미지 등)를 JSON 데이터로 응답해줍니다. 
 <br/>
 
-#### URL 파라미터
+**URL 파라미터**
 
 - apiKey
 - spaceId
