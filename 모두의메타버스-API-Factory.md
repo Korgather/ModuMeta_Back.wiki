@@ -6,9 +6,9 @@
 
 ![image](https://user-images.githubusercontent.com/35059497/164217677-3866558f-a06d-40ea-8f4e-1fefcdc961cc.png)
 
-# 게더타운
+# 02. 게더타운
 
-## 02. 게더타운 API 설명
+## 1. 게더타운 API 설명
 
 <br/>
 
@@ -56,7 +56,7 @@ setMap API는 apiKey 를 통해 Owner 권한이 있는 맵 인지를 판단한 �
 
 <br/>
 
-## 03. getMap과 setMap을 이용한 음악 오브젝트 삽입
+## 2. getMap과 setMap을 이용한 음악 오브젝트 삽입
 
 ![image](https://user-images.githubusercontent.com/35059497/164221002-4808bb07-8783-4155-be4a-3a5f1a1ff948.png)
 
@@ -299,7 +299,7 @@ public class GatherTownSampleMusic extends GatherTownMapResponseDto.GatherTownOb
 </details>
 
 
-## 03. 젭(Zep)
+# 03. 젭(Zep)
 
 ### Zep 에서 제공하는 API가 생기면 업데이트 예정
 
