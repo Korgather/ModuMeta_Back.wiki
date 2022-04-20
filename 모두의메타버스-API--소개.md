@@ -1,0 +1,5 @@
+모두의메타버스 ‘API 팩토리’는 게더타운이 제공하는 API 중 getMap 과 setMap API를 사용해 맵 데이터 백업, 사운드 오브젝트 삽입 기능을 제공하고있습니다.
+
+게더타운 HTTP API 레퍼런스 링크:  [Gather HTTP API (notion.so))](https://www.notion.so/Gather-HTTP-API-3bbf6c59325f40aca7ef5ce14c677444)
+
+![image](https://user-images.githubusercontent.com/35059497/164217677-3866558f-a06d-40ea-8f4e-1fefcdc961cc.png)
