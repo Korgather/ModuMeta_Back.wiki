@@ -1,4 +1,4 @@
-## 01. 소개
+# 01. 소개
 
 모두의메타버스 ‘API 팩토리’는 게더타운이 제공하는 API 중 getMap 과 setMap API를 사용해 맵 데이터 백업, 사운드 오브젝트 삽입 기능을 제공하고있습니다.
 
@@ -6,6 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/35059497/164217677-3866558f-a06d-40ea-8f4e-1fefcdc961cc.png)
 
+# 게더타운
 
 ## 02. 게더타운 API 설명
 
@@ -55,7 +56,7 @@ setMap API는 apiKey 를 통해 Owner 권한이 있는 맵 인지를 판단한 �
 
 <br/>
 
-### c. getMap과 setMap을 이용한 음악 오브젝트 삽입
+## 03. getMap과 setMap을 이용한 음악 오브젝트 삽입
 
 ![image](https://user-images.githubusercontent.com/35059497/164221002-4808bb07-8783-4155-be4a-3a5f1a1ff948.png)
 
